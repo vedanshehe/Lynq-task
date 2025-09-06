@@ -1,2 +1,0 @@
-# Lynq-task
-induction task 
